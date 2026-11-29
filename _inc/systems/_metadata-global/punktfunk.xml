@@ -1,0 +1,18 @@
+<theme>
+    <variables>
+        <systemName>Punktfunk</systemName>
+        <systemDescription>Punktfunk is a low-latency game streaming client from unom. It streams games from a Linux or Windows PC over its own QUIC-based protocol, with virtual displays that match the stream's resolution to the screen you play on. Each entry here is a saved launcher link that connects to a paired host and starts one game, ready to play.</systemDescription>
+        <systemManufacturer>unom</systemManufacturer>
+        <systemReleaseYear></systemReleaseYear>
+        <systemReleaseDate></systemReleaseDate>
+        <systemReleaseDateFormated></systemReleaseDateFormated>
+        <systemHardwareType>Streaming</systemHardwareType>
+        <systemCoverSize>3-4</systemCoverSize>
+        <systemCoverSizeType>portrait</systemCoverSizeType>
+        <systemColor>7851A9</systemColor>
+        <systemColorPalette1>7851A9</systemColorPalette1>
+        <systemColorPalette2>A79FF8</systemColorPalette2>
+        <systemColorPalette3>D2C9FB</systemColorPalette3>
+        <systemColorPalette4>16132A</systemColorPalette4>
+    </variables>
+</theme>
